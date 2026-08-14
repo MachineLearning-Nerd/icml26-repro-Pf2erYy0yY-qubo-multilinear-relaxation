@@ -1,0 +1,35 @@
+{
+  "paper": {
+    "title": "Optimal Transport–Guided Stochastic Control for Graph Combinatorial Optimization",
+    "openreview_id": "Pf2erYy0yY",
+    "openreview_url": "https://openreview.net/forum?id=Pf2erYy0yY",
+    "submitted_pdf_url": "https://openreview.net/attachment?id=Pf2erYy0yY&name=originally_submitted_PDF",
+    "published_pdf_url": "https://openreview.net/pdf/ae6afb5aaecde12c757f98d651356abec378c016.pdf",
+    "authors": [
+      "Yang Huang",
+      "Yifan Zhang",
+      "Jian Cheng"
+    ],
+    "conference": "Proceedings of the 43rd International Conference on Machine Learning",
+    "author_record_url": "https://people.ucas.ac.cn/~chengjian"
+  },
+  "retrieved_at_utc": "2026-08-14T00:00:00Z",
+  "legacy_identifier_correction": {
+    "incorrect_id": "2605.10917",
+    "incorrect_id_url": "https://arxiv.org/abs/2605.10917",
+    "incorrect_id_title": "Optimal and Scalable MAPF via Multi-Marginal Optimal Transport and Schrödinger Bridges",
+    "reason": "The legacy logbook associated this unrelated arXiv record with OpenReview Pf2erYy0yY. It is not used as the paper source."
+  },
+  "source_access": {
+    "paper_metadata": "confirmed from the OpenReview-indexed paper record, ICML 2026 downloads, and an author publication record",
+    "pdf": "linked but not vendored; noninteractive OpenReview retrieval returned browser verification during this audit",
+    "unverified_mirrors_used": false
+  },
+  "external_companion": {
+    "repository": "https://huggingface.co/spaces/DineshAI/Pf2erYy0yY",
+    "commit": "391665b3aa5f07fe48b444a8b26b39968a693466",
+    "artifact_bucket": "https://huggingface.co/buckets/DineshAI/Pf2erYy0yY-artifacts/tree/v2",
+    "role": "separate reproduction logbook; not canonical evidence for this repository"
+  },
+  "official_implementation": null
+}

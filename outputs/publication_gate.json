@@ -1,0 +1,31 @@
+{
+  "publication_gate_passed": true,
+  "repository": "icml26-optimal-transport-guided-stochastic-control",
+  "paper": "Pf2erYy0yY",
+  "checks": {
+    "repository_name": true,
+    "paper_record": true,
+    "c1_summary": true,
+    "independent_verifier": true,
+    "claim_boundaries": true,
+    "publication_docs": true,
+    "citation_and_thanks": true,
+    "branch_normalization": true,
+    "no_top_level_trackio": true,
+    "no_hygiene_hits": true
+  },
+  "source_checks": {
+    "paper_id": true,
+    "paper_title": true,
+    "authors": true,
+    "primary_urls": true,
+    "legacy_id_corrected": true,
+    "no_unverified_mirror": true
+  },
+  "hygiene_hits": {},
+  "claim_statuses": {
+    "claim1": "VERIFIED_SCOPED",
+    "claim2": "NOT_REPRODUCED_LOCALLY",
+    "claim3": "NOT_REPRODUCED_LOCALLY"
+  }
+}

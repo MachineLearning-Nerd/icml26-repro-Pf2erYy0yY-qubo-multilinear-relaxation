@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Clean-room QUBO multi-linear relaxation exactness (ICML 2026,
-arXiv 2605.10917; OpenReview Pf2erYy0yY).
+OpenReview Pf2erYy0yY).
 
 C1: "Framework solves QUBO via continuous multi-linear relaxation that is exact in preserving
 optimal binary solutions."

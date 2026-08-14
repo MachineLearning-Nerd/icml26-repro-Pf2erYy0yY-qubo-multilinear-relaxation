@@ -1,0 +1,14 @@
+{
+  "seed": 93,
+  "cases": 12,
+  "rounding_checks": 480,
+  "max_rounding_violation": 0.0,
+  "control_binary_minimum": -6.0,
+  "control_naive_value": -6.25,
+  "checks": {
+    "rounding_never_increases_multilinear": true,
+    "rounding_vertices_respect_binary_minimum": true,
+    "explicit_naive_relaxation_gap": true
+  },
+  "all_checks_pass": true
+}

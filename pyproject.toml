@@ -1,8 +1,12 @@
 [project]
-name = "icml26-repro-Pf2erYy0yY-qubo-multilinear-relaxation"
+name = "icml26-optimal-transport-guided-stochastic-control"
 version = "0.1.0"
-description = "Clean-room repro of QUBO multi-linear relaxation exactness, ICML 2026, OpenReview Pf2erYy0yY."
+description = "Scoped reproduction audit for Optimal Transport-Guided Stochastic Control for Graph Combinatorial Optimization."
 requires-python = ">=3.11,<3.13"
 dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
 [tool.pytest.ini_options]
 pythonpath = ["repro/src"]
